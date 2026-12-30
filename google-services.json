@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "279510015458",
+    "project_id": "gen-lang-client-0506462164",
+    "storage_bucket": "gen-lang-client-0506462164.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:279510015458:android:7e95f486280b7efcabadbb",
+        "android_client_info": {
+          "package_name": "com.deltaai.tradingsignalpro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYYh75pSrJCQiZKk6DHIMH-c4JwEXdes8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
